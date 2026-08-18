@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+*{
+  font-family: 'Saira', sans-serif;
+}
+
+:root {
+  --color-dark-100: #1a1a1a;
+  --color-dark-200: #1f1f1f;
+  --color-dark-300: #2d2d2d;
+  --color-purple: #8b5cf6;
+  --color-pink: #ec4899;
+  --color-blue: #3b82f6;
+}
+
+body {
+  margin: 0;
+  background: var(--color-dark-100);
+}
+
+.typewriter {
+  display: inline-block;
+  font-size: 1.5rem;
+  width: 0;
+  padding-right: 0.25em;
+  border-right: 0.15em solid var(--color-purple);
+  white-space: nowrap;
+  overflow: hidden;
+  animation: typing 4s linear forwards, blink-caret 0.8s step-end infinite;
+}
+
+@keyframes typing {
+  from { 
+    width: 0;
+  }
+  to { 
+    width: 19.5em;
+  }
+}
+
+@keyframes blink-caret {
+  0%, 100% {
+    border-color: transparent;
+  }
+  50% {
+    border-color: var(--color-purple);
+  }
+}
